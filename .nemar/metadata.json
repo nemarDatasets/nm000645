@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during motor imagery of both ankles (Khan et al. 2025)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements, including both-ankle imagery, in healthy participants. Data were collected with a NIRSport2 system (NIRx) at about 10.17 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, accompanied by an open-access data paper.",
+  "methods_description": "Data were recorded from healthy participants using the NIRSport2 continuous-wave fNIRS system (NIRx Medical Technologies) at a sampling frequency of 10.1725 Hz during motor imagery tasks. Raw SNIRF acquisitions were converted to BIDS without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gilani, Hammad": {
       "orcid": "0000-0002-2036-9601"
@@ -12,6 +17,28 @@
     "Naseer, Noman": {},
     "Mirtaheri, Peyman": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "lower limb"
+    },
+    {
+      "term": "ankle"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.29979421.v1",
@@ -34,43 +61,35 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Both Ankle fNIRS MI dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "13.83 MB (14 files)"
+    "179 MB (189 files)"
   ],
   "formats": [
+    ".cmp",
+    ".csv",
+    ".hdr",
     ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".pdf",
+    ".png",
+    ".prt",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".xlsx",
+    ".zip"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb (ankle) movements in healthy participants. Data were collected with a NIRSport2 system at about 10.17 Hz and are provided here in BIDS-NIRS format (SNIRF) as a converted copy of a public figshare release. The dataset supports research on lower-limb motor imagery decoding and brain-computer interfaces.",
-  "methods_description": "Recordings were made with a NIRSport2 system (NIRx Medical Technologies) at a sampling frequency of 10.1725 Hz during motor imagery tasks. Raw SNIRF continuous-wave intensity files were converted to BIDS-NIRS without filtering, resampling or rescaling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "lower limb"
-    },
-    {
-      "term": "ankle"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared"
-    }
-  ],
-  "source_hash": "72e1d0b1f1127513c1248ccf0207e285b41cb6064a570806b96e381740c919de"
+  "source_hash": "0bd5f138e6c6ddab756bd918edb6add17301cf843001d7f1b00b51b1d07bd5ed"
 }
