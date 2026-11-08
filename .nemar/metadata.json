@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS during motor imagery of both ankles (Khan et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements, including both-ankle imagery, in healthy participants. Data were collected with a NIRSport2 system (NIRx) at about 10.17 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, accompanied by an open-access data paper.",
-  "methods_description": "Data were recorded from healthy participants using the NIRSport2 continuous-wave fNIRS system (NIRx Medical Technologies) at a sampling frequency of 10.1725 Hz during motor imagery tasks. Raw SNIRF acquisitions were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb (both ankle) movements in healthy participants. Signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760/850 nm) over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, which accompanies an open-access data descriptor on lower-limb knee and ankle motor imagery.",
+  "methods_description": "fNIRS data were collected with a NIRx NIRSport2 continuous-wave system (760 and 850 nm, 10.1725 Hz) using 8 sources and 8 detectors forming 20 channels placed over the motor cortex according to the 10-20 system. Participants performed motor imagery tasks of ankle dorsiflexion/plantarflexion. Raw SNIRF acquisitions were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,11 +25,6 @@
       "term": "motor imagery"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "lower limb"
     },
     {
@@ -37,6 +32,14 @@
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor cortex"
     }
   ],
   "related_identifiers": [
@@ -91,5 +94,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "0bd5f138e6c6ddab756bd918edb6add17301cf843001d7f1b00b51b1d07bd5ed"
+  "source_hash": "852db1740bdd8f73d6d5940095d49bd584222691690908c81b8770c3752676e3"
 }
