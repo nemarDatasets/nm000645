@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of both ankles in adults (Khan et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of dorsiflexion and plantarflexion of both ankles in healthy adults. Data were collected with a NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This BIDS-NIRS (SNIRF) copy contains 13 raw recordings from the 'Both Ankle' figshare release, which forms part of a larger lower-limb motor imagery dataset.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 760 and 850 nm wavelengths, 8 sources and 8 detectors forming 20 channels. Optodes were placed over the motor cortex following the 10-20 system. Participants performed motor imagery of ankle dorsiflexion and plantarflexion.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of ankle dorsiflexion and plantarflexion of both ankles in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors forming 20 channels) over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the 'Both Ankle' record of a larger lower-limb knee and ankle motor imagery data release.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The montage had 8 sources and 8 detectors forming 20 channels over the motor cortex, placed according to the 10-20 system. Participants performed motor imagery of ankle dorsiflexion and plantarflexion. Raw SNIRF acquisitions were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,13 +28,18 @@
       "term": "ankle"
     },
     {
+      "term": "dorsiflexion and plantarflexion"
+    },
+    {
       "term": "lower limb"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "motor cortex"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -89,5 +94,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "c3ada48ac00ea925a46b3302adca1b680004bd7690cfe09f04a41bb2af05db5c"
+  "source_hash": "0f1602489d20a60649df9fe4c907faef5d29d4b2df21079c7601f38323e1472d"
 }
