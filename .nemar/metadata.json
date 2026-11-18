@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of both ankles in adults (Khan et al. 2025)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of ankle dorsiflexion and plantarflexion of both ankles in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors forming 20 channels) over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the 'Both Ankle' record of a larger lower-limb knee and ankle motor imagery data release.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 760 and 850 nm wavelengths. The montage had 8 sources and 8 detectors forming 20 channels over the motor cortex, placed according to the 10-20 system. Participants performed motor imagery of ankle dorsiflexion and plantarflexion. Raw SNIRF acquisitions were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of dorsiflexion and plantarflexion of both ankles in healthy adults. Signals were recorded over the motor cortex with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels). This copy is the 'Both Ankle' record of a lower-limb motor imagery data release, converted to BIDS-NIRS in SNIRF format.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm wavelengths). Optodes were placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of ankle dorsiflexion and plantarflexion. Ethical approval was granted by the Ethical Committee at Air University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,21 +25,16 @@
       "term": "motor imagery"
     },
     {
-      "term": "ankle"
-    },
-    {
-      "term": "dorsiflexion and plantarflexion"
+      "term": "ankle dorsiflexion and plantarflexion"
     },
     {
       "term": "lower limb"
     },
     {
-      "term": "brain-computer interface"
+      "term": "motor cortex"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "brain-computer interface"
     }
   ],
   "related_identifiers": [
@@ -94,5 +89,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "0f1602489d20a60649df9fe4c907faef5d29d4b2df21079c7601f38323e1472d"
+  "source_hash": "8f0b016da1aaf91911e20b4e1b139513b4eed14a5fbc981cde2e88ddf93bcc54"
 }
