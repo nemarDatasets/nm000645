@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of both ankles in adults (Khan et al. 2025)",
+  "Name": "Both Ankle fNIRS MI dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
