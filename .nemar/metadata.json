@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements (ankle dorsiflexion/plantarflexion and knee flexion/extension) in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This BIDS-NIRS copy contains 13 SNIRF recordings from the 'Both Ankle' release, with events annotated per run.",
-  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm) placed over the motor cortex according to the 10-20 system, while participants performed motor imagery tasks. Ethical approval was granted by the Ethical Committee at Air University.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements, in the 'Both Ankle' subset of a larger lower-limb collection. Data were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors forming 20 channels over the motor cortex). This copy is converted to BIDS-NIRS (SNIRF) and includes 13 raw recordings with event markers.",
+  "methods_description": "Recordings used a NIRx NIRSport2 continuous-wave system at 10.1725 Hz with 760 and 850 nm wavelengths. Eight sources and eight detectors formed 20 channels over the motor cortex, placed according to the 10-20 system. Participants performed motor imagery of ankle dorsiflexion and plantarflexion. The raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -37,6 +37,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor cortex"
     }
   ],
   "related_identifiers": [
