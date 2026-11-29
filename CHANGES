@@ -1,3 +1,12 @@
+1.0.13 2026-11-29
+  - SNIRF metadata scrubbed in 35 BIDS recording(s): MeasurementDate set to 1 January of the recording year (35 tag(s) over tree and archives). Signal data unchanged.
+  - NIRx header/info files: Date set to 1 January of the recording year in 13 file(s) (time of day kept).
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3389_frobt.2025.1695169.pdf).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
+  - Home-directory paths replaced by '~' in sourcedata/figshare_29979421/2023-01-18_001_config.json, sourcedata/figshare_29979421/2023-01-19_001_config.json, sourcedata/figshare_29979421/2023-01-24_001_config.json, sourcedata/figshare_29979421/2023-01-25_001_config.json, sourcedata/figshare_29979421/2023-02-01_001_config.json, sourcedata/figshare_29979421/2023-02-02_001_config.json, sourcedata/figshare_29979421/2023-02-06_001_config.json, sourcedata/figshare_29979421/2023-02-08_001_config.json, sourcedata/figshare_29979421/2023-02-10_001_config.json, sourcedata/figshare_29979421/2023-02-15_001_config.json, sourcedata/figshare_29979421/2023-02-16_001_config.json, sourcedata/figshare_29979421/2023-12-12_001_config.json, sourcedata/figshare_29979421/2023-12-12_002_config.json.
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-29
   - 2026-11-20: Name set to "Both Ankle fNIRS MI dataset" (it was "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of both ankles in adults (Khan et al. 2025)"); this is the Name of the first upload.
   - 2026-11-24: Fix EthicsApprovals formatting in dataset_description.json.
