@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements (ankle dorsiflexion/plantarflexion) in healthy adults, collected with a NIRx NIRSport2 system at 10.1725 Hz. This is the 'Both Ankle' subset of a larger open-access lower-limb motor imagery release, converted to BIDS-NIRS in SNIRF format. It supports research on brain-computer interfaces and rehabilitation applications.",
-  "methods_description": "Recordings used a NIRx NIRSport2 with 8 sources and 8 detectors (20 channels) at 760 and 850 nm, sampled at 10.1725 Hz. Optodes were placed over the motor cortex following the 10-20 system. Participants performed motor imagery tasks, and the raw continuous-wave intensity data were converted to SNIRF/BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements (ankle dorsiflexion/plantarflexion and knee flexion/extension) in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This BIDS-NIRS copy contains 13 SNIRF recordings from the 'Both Ankle' release, with events annotated per run.",
+  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm) placed over the motor cortex according to the 10-20 system, while participants performed motor imagery tasks. Ethical approval was granted by the Ethical Committee at Air University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -86,9 +86,8 @@
     ".txt",
     ".wl1",
     ".wl2",
-    ".xlsx",
     ".yml",
     ".zip"
   ],
-  "source_hash": "91fc5b08cf4c5430a7adebfa597a643d47deb4d0028438fdf6bef12c96aaa56b"
+  "source_hash": "a0996a35a8bc949a4bf017049953f0592b0ee487b874552f5af07c798caabca2"
 }
