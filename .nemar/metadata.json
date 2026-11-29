@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of ankle dorsiflexion and plantarflexion of both ankles in healthy adults. Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors forming 20 channels) over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, comprising 13 raw recordings with event annotations.",
-  "methods_description": "fNIRS was recorded with a NIRSport2 system (NIRx Medical Technologies) at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm wavelengths) placed over the motor cortex according to the 10-20 system. Participants performed motor imagery of ankle dorsiflexion and plantarflexion. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb tasks (the 'Both Ankle' record: ankle dorsiflexion and plantarflexion). Data were collected with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) over the motor cortex. This copy is a BIDS-NIRS conversion of the public figshare release, containing 13 raw SNIRF recordings with event markers.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm) placed over the motor cortex following the 10-20 system. Participants performed motor imagery tasks of lower-limb ankle and knee movements. Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,12 @@
       "term": "ankle"
     },
     {
-      "term": "motor cortex"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -90,5 +92,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "1b30d99e6bd11e544137db0eee0a0fcb6b5345e1ed55b6c08f7ff8e6e8d3d4a9"
+  "source_hash": "ea72ab46473682c267b98affbb0cd425aedb7730182ab452dbe58c83e77e299d"
 }
