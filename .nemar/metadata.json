@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements, specifically the 'Both Ankle' task (ankle dorsiflexion and plantarflexion). Data were recorded with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 channels, 760/850 nm, 10.1725 Hz) over the motor cortex. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release, covering 13 recordings.",
-  "methods_description": "fNIRS signals were recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm wavelengths) placed over the motor cortex according to the 10-20 system. Participants performed motor imagery tasks of lower-limb movements. Raw SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements, specifically the 'Both Ankle' task. Data were recorded with an NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) placed over the motor cortex. This is a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying a lower-limb knee and ankle motor imagery data descriptor.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors (20 channels, 760 and 850 nm wavelengths) arranged according to the 10-20 system over the motor cortex. Participants performed motor imagery of ankle dorsiflexion/plantarflexion and knee flexion/extension. Raw continuous-wave intensity SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "180 MB (190 files)"
+    "233 MB (225 files)"
   ],
   "formats": [
     ".cmp",
