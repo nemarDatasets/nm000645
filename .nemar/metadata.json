@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired during motor imagery of lower-limb movements (ankle dorsiflexion/plantarflexion) in healthy participants. Data were recorded with a NIRx NIRSport2 system (760/850 nm, 10.1725 Hz, 8 sources and 8 detectors, 20 channels) placed over the motor cortex. This copy is a BIDS-NIRS conversion (SNIRF) of the public figshare release, covering the 'Both Ankle' record.",
-  "methods_description": "fNIRS was recorded with a NIRSport2 system (NIRx) at 10.1725 Hz using 8 sources and 8 detectors forming 20 channels at 760 and 850 nm. The montage followed the 10-20 system over the motor cortex. Participants performed motor imagery tasks of lower-limb movements. Raw continuous-wave intensity SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 13 participants performing bilateral ankle motor imagery. It is the bilateral-ankle subset of a 22-participant multi-joint lower-limb cohort that included 21 healthy adults and one participant with a right above-knee amputation. Data were acquired with a NIRx NIRSport2 system and are provided in SNIRF format with montage and quality-control derivatives.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors. This gave 20 source-detector pairs at 760 and 850 nm, or 40 channels per recording. Participants performed a bilateral ankle motor imagery task. The data were converted to BIDS-NIRS in SNIRF 1.1 format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,10 +25,10 @@
       "term": "motor imagery"
     },
     {
-      "term": "lower limb"
+      "term": "ankle"
     },
     {
-      "term": "ankle"
+      "term": "lower limb"
     },
     {
       "term": "brain-computer interface"
@@ -70,24 +70,15 @@
     "233 MB (225 files)"
   ],
   "formats": [
-    ".cmp",
-    ".csv",
-    ".hdr",
+    ".html",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
-    ".prt",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "69ac49fb4962900eba84cb508202d0de35ec47a5a3938d3c94b2acbc7a5719a2"
+  "source_hash": "6021cc9317154cc7e7d7820f1e2159eecb3d28e4567845c528a4012dc7d29273"
 }
