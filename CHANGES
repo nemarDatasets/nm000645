@@ -1,3 +1,7 @@
+1.0.18 2026-12-11
+  - Reconciled dataset_description.json Name, Version (1.0.18), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
+  - pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
+
 1.0.17 2026-12-11
   - Reconciled dataset_description.json Name, Version (1.0.17), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
   - quarantined and removed 261 remaining sourcedata/auxiliary file(s) from HEAD; pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
