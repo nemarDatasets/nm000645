@@ -12,7 +12,7 @@
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.6084/m9.figshare.29979421.v1",
-    "https://figshare.com/articles/dataset/Both_Ankle_fNIRS_MI_dataset/29979421",
+    "https://figshare.com/articles/dataset/29979421",
     "https://doi.org/10.3389/frobt.2025.1695169"
   ],
   "GeneratedBy": [
@@ -25,13 +25,15 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.6084/m9.figshare.29979421.v1",
-      "URL": "https://figshare.com/articles/dataset/Both_Ankle_fNIRS_MI_dataset/29979421"
+      "DOI": "10.6084/m9.figshare.29979421.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.29979421.v1",
+      "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/frobt.2025.1695169).",
+  "HowToAcknowledge": "Please cite the original upstream dataset (\"Both Ankle fNIRS MI dataset\", https://doi.org/10.6084/m9.figshare.29979421.v1, Version 1) and the associated publication (https://doi.org/10.3389/frobt.2025.1695169).",
   "EthicsApprovals": [
-    "Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003; Approval No. AU/EA/2023/02/008)."
+    "Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003).",
+    "Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2023/02/008)."
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }
