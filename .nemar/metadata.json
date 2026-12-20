@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "Continuous-wave fNIRS recordings of bilateral ankle motor imagery from 13 participants, acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). This BIDS-NIRS conversion covers the bilateral ankle subset of a 22-participant multi-joint lower-limb cohort, which included 21 healthy adults and one participant with a right above-knee amputation. The data support research on motor imagery, brain-computer interfaces and rehabilitation robotics.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave fNIRS system at 10.1725 Hz, using 8 sources and 8 detectors. This gives 20 source-detector pairs measured at 760 and 850 nm, or 40 channels per recording. Participants performed a bilateral ankle motor imagery task. The data were stored in SNIRF format and converted to BIDS-NIRS.",
+  "description": "A BIDS-NIRS formatted continuous-wave fNIRS dataset of motor imagery involving both ankles, recorded from 13 participants with a NIRx NIRSport2 system. Each recording has 40 channels (8 sources, 8 detectors, 760 and 850 nm wavelengths) sampled at 10.17 Hz. The dataset is a BIDS conversion of the public Figshare release and includes montage and quality-report derivatives.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave system using 8 sources, 8 detectors and 20 source-detector pairs at wavelengths of 760 and 850 nm, sampled at 10.1725 Hz. Each participant completed one motor imagery task recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4d476802b3e5d092595102eac0e10286f49af76d61b6a71ff52140886a38ef03"
+  "source_hash": "cadd0002e9b1747d945dbb213ae24700ac59d5808ae96677373ce632a8d547be"
 }
