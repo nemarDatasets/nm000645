@@ -1,29 +1,32 @@
-1.0.18 2026-12-12
+1.0.19	2026-12-20
+	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, added Directory layout section to README, and clarified historical removed paths in CHANGES.
+
+1.0.18	2026-12-12
   - Reconciled dataset_description.json Name, Version (1.0.18), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
   - pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
 
-1.0.17 2026-12-11
+1.0.17	2026-12-11
   - Reconciled dataset_description.json Name, Version (1.0.17), pinned SourceDatasets Version (1), complete upstream Authors (5), and verified ethics metadata.
   - quarantined and removed 261 remaining sourcedata/auxiliary file(s) from HEAD; pinned .gitattributes so text/HTML sidecars stay in regular Git, aligned README with exact HEAD contents and prior review feedback, and added 4-file regular-Git derivatives/neuralreport/ QC summary.
 
-1.0.16 2026-11-30
+1.0.16	2026-11-30
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
   - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included) (subsequently removed).
   - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
-1.0.15 2026-11-29
+1.0.15	2026-11-29
   - NIRx header/info files: Date set to 1 January of the recording year in 13 file(s) (time of day kept).
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - Spreadsheets converted to tab-separated text (one .tsv per sheet, cell values only) and the .xlsx originals removed, because the identifier screen treats office files as documents: sourcedata/figshare_29979421/2023-12-12_001_TLPBW0p3s_THPBW0p01s_ZNORM_BLZA10_GLM_Results.xlsx (9 sheets); sourcedata/figshare_29979421/2023-12-12_002_TLPBW0p3s_THPBW0p01s_ZNORM_BLZA10_GLM_Results.xlsx (9 sheets).
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
-1.0.13 2026-11-29
+1.0.13	2026-11-29
   - SNIRF metadata scrubbed in 35 BIDS recording(s): MeasurementDate set to 1 January of the recording year (35 tag(s) over tree and archives). Signal data unchanged.
   - NIRx header/info files: Date set to 1 January of the recording year in 13 file(s) (time of day kept).
   - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3389_frobt.2025.1695169.pdf).
@@ -32,7 +35,7 @@
   - Home-directory paths replaced by '~' in sourcedata/figshare_29979421/2023-01-18_001_config.json, sourcedata/figshare_29979421/2023-01-19_001_config.json, sourcedata/figshare_29979421/2023-01-24_001_config.json, sourcedata/figshare_29979421/2023-01-25_001_config.json, sourcedata/figshare_29979421/2023-02-01_001_config.json, sourcedata/figshare_29979421/2023-02-02_001_config.json, sourcedata/figshare_29979421/2023-02-06_001_config.json, sourcedata/figshare_29979421/2023-02-08_001_config.json, sourcedata/figshare_29979421/2023-02-10_001_config.json, sourcedata/figshare_29979421/2023-02-15_001_config.json, sourcedata/figshare_29979421/2023-02-16_001_config.json, sourcedata/figshare_29979421/2023-12-12_001_config.json, sourcedata/figshare_29979421/2023-12-12_002_config.json.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-29
+1.0.12	2026-11-29
   - 2026-11-20: Name set to "Both Ankle fNIRS MI dataset" (it was "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of both ankles in adults (Khan et al. 2025)"); this is the Name of the first upload.
   - 2026-11-24: Fix EthicsApprovals formatting in dataset_description.json.
   - README title set to the dataset Name (it gave an earlier name, "fNIRS with motion during motor imagery of dorsiflexion and plantarflexion of both ankles in adults (Khan et al. 2025)").
@@ -40,52 +43,52 @@
   - Version in dataset_description.json set to 1.0.12.
   - No data file changed.
 
-1.0.11 2026-11-19
+1.0.11	2026-11-19
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution
 
-1.0.10 2026-11-18
+1.0.10	2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.9 2026-11-18
+1.0.9	2026-11-18
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.8 2026-11-18
+1.0.8	2026-11-18
   - README: the 'staged deposit, prior to publication review' wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as made for a staged deposit.
 
-1.0.7 2026-11-17
+1.0.7	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.6 2026-11-14
+1.0.6	2026-11-14
   - Name changed to an interim working title (was "fNIRS during motor imagery of both ankles (Khan et al. 2025)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
-1.0.5 2026-11-14
+1.0.5	2026-11-14
   - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
 
-1.0.4 2026-11-13
+1.0.4	2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.3 2026-11-12
+1.0.3	2026-11-12
   - Enrichment, additions only: nothing already in the dataset was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (33 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json (subsequently removed).
 
-1.0.2 2026-11-08
-  - Paper/report match: code/paper_match/ (match.json: the match made against commit 95a957ac0bd3; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.3389_frobt.2025.1695169.txt (CC-BY).
+1.0.2	2026-11-08
+  - Paper/report match: code/paper_match/ (match.json: the match made against commit 95a957ac0bd3; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification" (subsequently removed).
+  - sourcedata/paper/ added: 10.3389_frobt.2025.1695169.txt (CC-BY) (subsequently removed).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName, NIRSPlacementScheme added to 13 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 1 disagreement(s) between the paper and the data recorded; the data were kept.
 
-1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (188 files, 172,094,899 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+1.0.1	2026-11-05
+  - sourcedata/ added: the original release files exactly as downloaded (188 files, 172,094,899 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README) (subsequently removed).
   - code/ added: converter snapshot ef0f536838, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt) (subsequently removed).
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to an interim working title (was "Both Ankle fNIRS MI dataset").
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
