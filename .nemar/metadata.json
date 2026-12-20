@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "Continuous-wave fNIRS recordings from 13 participants performing bilateral (both) ankle motor imagery, converted to BIDS-NIRS from a public Figshare release. The data are a subset of a 22-participant multi-joint lower-limb cohort (21 healthy adults and one participant with a right above-knee amputation). Recordings were acquired with a NIRx NIRSport2 system and are provided as SNIRF files with a montage derivative and quality-control summaries.",
-  "methods_description": "Recorded with a NIRx NIRSport2 system at 10.1725 Hz using 8 sources and 8 detectors, giving 20 source-detector pairs at 760 and 850 nm (40 channels per SNIRF file). Participants performed a bilateral ankle motor imagery task. Measurement dates were coarsened to January 1 of the recording year.",
+  "description": "Continuous-wave fNIRS recordings of bilateral ankle motor imagery from 13 participants, acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 760 and 850 nm). This BIDS-NIRS conversion covers the bilateral ankle subset of a 22-participant multi-joint lower-limb cohort, which included 21 healthy adults and one participant with a right above-knee amputation. The data support research on motor imagery, brain-computer interfaces and rehabilitation robotics.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave fNIRS system at 10.1725 Hz, using 8 sources and 8 detectors. This gives 20 source-detector pairs measured at 760 and 850 nm, or 40 channels per recording. Participants performed a bilateral ankle motor imagery task. The data were stored in SNIRF format and converted to BIDS-NIRS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f14c579e580cba99d6bb8013aae6de6ea24e9fcca91ed3eb29ee4e6b51dc1734"
+  "source_hash": "4d476802b3e5d092595102eac0e10286f49af76d61b6a71ff52140886a38ef03"
 }
