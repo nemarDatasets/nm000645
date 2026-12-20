@@ -2,25 +2,40 @@
 
 ## Overview
 
-BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of `13` continuous-wave fNIRS recording(s) across `13` participant(s) (`0.6600` hours) from `10.6084/m9.figshare.29979421.v1` (Version `1`, `CC-BY-4.0`), accompanying `10.3389/frobt.2025.1695169`.
+BIDS-NIRS 1.10.0 raw dataset with 13 continuous-wave SNIRF recordings from exactly these subjects: `sub-p001`, `sub-p002`, `sub-p003`, `sub-p004`, `sub-p005`, `sub-p006`, `sub-p007`, `sub-p008`, `sub-p009`, `sub-p010`, `sub-p011`, `sub-p012`, and `sub-p013`. There are no session labels and no `*_scans.tsv` files. Each subject has one `task-motorimagery` recording, for 13 recordings total and 0.6600 hours.
 
-- **Cohort and recordings (`13` participant(s), `13` SNIRF recording(s), `0.6600` hours):** Converts all `13` raw continuous-wave `bilateral ankle (`Both Ankle`)` motor-imagery (`task-motorimagery`) fNIRS recordings from the pinned Figshare deposit (`10.6084/m9.figshare.29979421.v1`), representing the `13`-participant `bilateral ankle (`Both Ankle`)` release subset of the `22`-participant multi-joint cohort (`21` healthy adults plus `1` participant with a right above-knee amputation) described in `https://doi.org/10.3389/frobt.2025.1695169`. Acquired on a NIRx NIRSport2 system at `10.1725 Hz` across `8` sources and `8` detectors (`20` source-detector pairs measured at `760.0` nm and `850.0` nm = `40` `NIRSCWAMPLITUDE` channels per SNIRF file, `units: n/a`). SNIRF `MeasurementDate` tags are coarsened to `January 1` of the recording year (`YYYY-01-01`). Includes `derivatives/fnirs-montage/` and a 4-file regular-Git `derivatives/neuralreport/` quality-control summary. NeuralReport QC (`derivatives/neuralreport/`): `qc_passed=True` (`13/13` SNIRF recordings loaded).
-- **Omitted upstream files:** Native NIRx `.zip` source archives (containing `.roh`, `.acc`, `.wl1`, `.wl2`, and `_config.hdr` headers with day-level acquisition dates and clock timestamps), duplicate Homer `.nirs` and filtered derivative `.snirf` copies, `_probeInfo.mat` and `_lsl.tri` auxiliary files, `.csv`/`.xlsx` summary tables, and internal participant crosswalk files are omitted from this BIDS repository and remain available at `https://doi.org/10.6084/m9.figshare.29979421.v1`.
+Every recording has 40 channels and a sampling rate of 10.1725 Hz:
 
-## Upstream data citation and published study
+| Recording | Channels | Sampling rate (Hz) |
+| --- | ---: | ---: |
+| `sub-p001` | 40 | 10.1725 |
+| `sub-p002` | 40 | 10.1725 |
+| `sub-p003` | 40 | 10.1725 |
+| `sub-p004` | 40 | 10.1725 |
+| `sub-p005` | 40 | 10.1725 |
+| `sub-p006` | 40 | 10.1725 |
+| `sub-p007` | 40 | 10.1725 |
+| `sub-p008` | 40 | 10.1725 |
+| `sub-p009` | 40 | 10.1725 |
+| `sub-p010` | 40 | 10.1725 |
+| `sub-p011` | 40 | 10.1725 |
+| `sub-p012` | 40 | 10.1725 |
+| `sub-p013` | 40 | 10.1725 |
 
-- **Upstream dataset (`SourceDatasets`):** Gilani, Hammad; Khan, Haroon; Minhas, Hamza Shabbir; Naseer, Noman; Mirtaheri, Peyman (2025). "Both Ankle fNIRS MI dataset". Figshare, Version 1, https://doi.org/10.6084/m9.figshare.29979421.v1 (`CC-BY-4.0`). (Figshare author display names list first creator as Hammad Nazeer / Hammad Gilani.)
-- **Published study (`ReferencesAndLinks`):** Khan, H., Minhas, H. S., Naseer, N., Nazeer, H., & Mirtaheri, P. (2025). *Open-access fNIRS dataset for motor imagery of lower-limb knee and ankle joint tasks*. *Frontiers in Robotics and AI*, https://doi.org/10.3389/frobt.2025.1695169.
+The recordings were acquired with a NIRx NIRSport2 system using 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths 760.0 and 850.0 nm. The source release is Figshare `10.6084/m9.figshare.29979421.v1`, Version `1`, under `CC-BY-4.0`. SNIRF `MeasurementDate` tags are coarsened to January 1 of the recording year.
 
-## Licence and ethics status
+## Upstream data and ethics
 
-- **Licence recorded for this deposit:** `CC-BY-4.0` (matching the upstream release `10.6084/m9.figshare.29979421.v1` Version `1` and covering the converted BIDS-NIRS files and `derivatives/neuralreport/`; see `LICENSE`).
-- **Ethics approvals recorded in `dataset_description.json`:** `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2021/03/003)."`; `"Ethical approval for the study was granted by the Ethical Committee at Air University (Approval No. AU/EA/2023/02/008)."` (see `10.3389/frobt.2025.1695169`).
+Please cite the upstream dataset and the associated publication listed in `dataset_description.json`.
+
+Ethics approvals recorded in `dataset_description.json` are Air University Ethical Committee approvals `AU/EA/2021/03/003` and `AU/EA/2023/02/008`.
 
 ## Directory layout
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `README`, `CHANGES`, `LICENSE` (`CC-BY-4.0`)
-- `sub-p001/`..`sub-p013/nirs/`: `13` participant directories containing `13` `.snirf` recordings (`10.1725 Hz`, `40` channels per recording) alongside `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`
-- `code/`: BIDS conversion and quality-check scripts
-- `derivatives/fnirs-montage/` and `derivatives/neuralreport/`: montage projection files and 4-file NeuralReport QC summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
+- Root: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-motorimagery_events.json`, `README`, `CHANGES`, `LICENSE`.
+- Raw recordings: `sub-p001/nirs/` through `sub-p013/nirs/`; each contains one `.snirf`, its `_nirs.json`, `_channels.tsv`, `_events.tsv`, `_optodes.tsv`, and `_coordsystem.json`.
+- Conversion and QC code: `code/README`, `code/conversion/`, `code/processing/`, and `code/qc/`.
+- Montage derivative: `derivatives/fnirs-montage/`, with `README.md`, `dataset_description.json`, montage tables, one montage channel/optode pair, and one fsaverage optode/coordsystem pair per subject.
+- NeuralReport derivative: `derivatives/neuralreport/`, containing `README.md`, `dataset_description.json`, `summary.json`, and `report.html`.
 
+No `sourcedata/` directory is present in this repository; upstream source archives and auxiliary files remain available from the cited Figshare release.

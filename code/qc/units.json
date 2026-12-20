@@ -1,7 +1,7 @@
 {
  "id": "figshare_29979421",
  "qc_version": "qc-1",
- "tree": "<workspace>",
+ "tree": "<PATH_TO_DATA>",
  "n_recordings": 13,
  "n_read": 13,
  "read_errors": [],

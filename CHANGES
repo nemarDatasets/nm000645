@@ -1,3 +1,7 @@
+1.0.20	2026-12-20
+	- Cured Gate v3.0 metadata and documentation: synchronized derivative SourceDatasets to the raw Version 1.0.20, neutralized internal provenance labels and path references, and made README recording facts and directory layout explicit.
+	- Updated code conversion inputs to use <PATH_TO_DATA> placeholders or caller-supplied CLI paths; regenerated the official NEMAR CC-BY-4.0 LICENSE.
+
 1.0.19	2026-12-20
 	- Updated LICENSE to byte-exact official NEMAR CC-BY-4.0 legal text, added Directory layout section to README, and clarified historical removed paths in CHANGES.
 
