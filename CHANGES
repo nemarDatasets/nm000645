@@ -1,3 +1,6 @@
+1.0.23	2026-12-21
+	- Reworded historical source-release references to match the files retained in this repository; no data files changed.
+
 1.0.22	2026-12-21
 	- Compacted CHANGES and aligned the README summary with the 10.17 Hz sampling-rate setting; no data files changed.
 
@@ -17,11 +20,11 @@
 	- Pinned .gitattributes for regular-Git text/HTML sidecars, synchronized README with the dataset, and added the regular-Git derivatives/neuralreport QC summary.
 
 1.0.17	2026-12-11
-	- Reconciled dataset metadata and ethics fields, then removed the remaining 261 sourcedata/auxiliary files from the repository.
+	- Reconciled dataset metadata and ethics fields, then removed the remaining 261 native source files from the repository.
 	- Pinned .gitattributes for regular-Git text/HTML sidecars and synchronized README and the derivatives/neuralreport QC summary.
 
 1.0.16	2026-11-30
-	- Corrected README and sourcedata/README to describe the files actually present, the de-identification edits, checksum/date caveats, and the coarsened SNIRF dates.
+	- Corrected README and the source-archive README to describe the files actually present, the de-identification edits, checksum/date caveats, and the coarsened SNIRF dates.
 	- Corrected source-code mapping and removed-QC-plot references in the documentation; bumped the dataset version. No data file changed.
 
 1.0.15	2026-11-29
@@ -51,7 +54,7 @@
 	- Removed staged-deposit wording from README and GeneratedBy metadata; the source licence permits redistribution.
 
 1.0.7	2026-11-17
-	- Removed the outdated README note saying original files were absent from sourcedata/; signal data were unchanged.
+	- Removed the outdated README note saying original files were absent from the source-data directory; signal data were unchanged.
 
 1.0.6	2026-11-14
 	- Changed the name to an interim working title and synchronized the README title.
