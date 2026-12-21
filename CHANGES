@@ -1,3 +1,6 @@
+1.0.26	2026-12-21
+	- Scrubbed workspace identifiers and historical changelog labels.
+
 1.0.25	2026-12-21	- Removed internal compute-scheduler label from neuralreport HTML.
 
 1.0.24	2026-12-21
@@ -73,7 +76,7 @@
 
 1.0.3	2026-11-12
 	- Additions only: added the fNIRS montage derivative (33 text files) with manifest and QA checks; existing dataset content was unchanged.
-	- Added conversion provenance in code/track2/wave_dce.json (later removed).
+	- Added conversion provenance in review enrichment metadata (later removed).
 
 1.0.2	2026-11-08
 	- Added paper/report matching notes and a CC-BY paper text copy (both later removed), and filled missing EthicsApprovals metadata.
@@ -84,4 +87,4 @@
 	- Added a CC-BY paper PDF (later removed), recorded QC results, and changed the dataset name to an interim working title.
 
 1.0.0	2026-11-05
-	- Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
+	- Initial dataset import: BIDS-NIRS conversion of the public source release.
