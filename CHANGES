@@ -1,3 +1,5 @@
+1.0.25	2026-12-21	- Removed internal compute-scheduler label from neuralreport HTML.
+
 1.0.24	2026-12-21
 	- Replaced internal converter/package and execution-environment markers with neutral open-science wording; no data files changed.
 
