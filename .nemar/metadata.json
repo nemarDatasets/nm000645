@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 13 participants performing a motor imagery task involving both ankles. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 source-detector pairs, 760 and 850 nm) and converted to BIDS-NIRS format with SNIRF files. It includes montage and report derivatives and is a BIDS conversion of a public Figshare release.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave system with 8 sources and 8 detectors forming 20 source-detector pairs (40 channels) at wavelengths of 760 and 850 nm, sampled at 10.17 Hz. Each subject completed one motor imagery task recording.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of motor imagery involving both ankles, recorded from 13 participants. Data were acquired with a NIRx NIRSport2 continuous-wave system (8 sources, 8 detectors, 40 channels, 760 and 850 nm) and converted to BIDS-NIRS in SNIRF format. The dataset supports research on lower-limb motor imagery and fNIRS-based brain-computer interfaces.",
+  "methods_description": "Continuous-wave fNIRS recordings were acquired with a NIRx NIRSport2 system using 8 sources and 8 detectors forming 20 source-detector pairs (40 channels with two wavelengths, 760 and 850 nm) at a sampling rate of 10.1725 Hz. Each participant completed one motor imagery task recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -80,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b87f24634b02440f21eb15ff8db947d23523166fdfa349c2f8e937a0190eda55"
+  "source_hash": "54ada857480bd3a8d9f50c3809926f2a1e72a76fcb586cb3a8b33c2a9714dd45"
 }
