@@ -4,7 +4,7 @@
 
 BIDS-NIRS 1.10.0 raw dataset with 13 continuous-wave SNIRF recordings from exactly these subjects: `sub-p001`, `sub-p002`, `sub-p003`, `sub-p004`, `sub-p005`, `sub-p006`, `sub-p007`, `sub-p008`, `sub-p009`, `sub-p010`, `sub-p011`, `sub-p012`, and `sub-p013`. There are no session labels and no `*_scans.tsv` files. Each subject has one `task-motorimagery` recording, for 13 recordings total and 0.6600 hours.
 
-Every recording has 40 channels and a sampling rate of 10.1725 Hz:
+Every recording has 40 channels and a sampling rate of 10.17 Hz (10.1725 Hz exact):
 
 | Recording | Channels | Sampling rate (Hz) |
 | --- | ---: | ---: |
