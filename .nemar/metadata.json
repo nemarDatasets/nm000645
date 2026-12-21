@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of motor imagery involving both ankles, recorded from 13 participants with a NIRx NIRSport2 continuous-wave system. Each recording has 40 channels (8 sources, 8 detectors, 20 source-detector pairs) at 760 and 850 nm, sampled at about 10.17 Hz. The data are organized in BIDS-NIRS format with SNIRF files, montage derivatives, and a quality-control report.",
-  "methods_description": "Continuous-wave fNIRS recordings were acquired with a NIRx NIRSport2 system using 8 sources, 8 detectors, 20 source-detector pairs, and wavelengths of 760 and 850 nm. Each of 13 subjects completed one motor imagery task recording at a 10.1725 Hz sampling rate. Data were converted to BIDS-NIRS from the public Figshare release.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of motor imagery tasks involving both ankles, recorded from 13 participants. Data were acquired with a NIRx NIRSport2 continuous-wave system (8 sources, 8 detectors, 20 source-detector pairs, 760 and 850 nm) and organized in BIDS-NIRS format with SNIRF files, events, optode tables and montage derivatives.",
+  "methods_description": "Continuous-wave fNIRS recordings were acquired with a NIRx NIRSport2 system using 8 sources and 8 detectors (20 source-detector pairs, 40 channels) at wavelengths of 760 and 850 nm, sampled at 10.1725 Hz. Each participant completed one motor imagery task recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -80,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ee1ff559726bf29d9ba06bfb8b798cd26af334ffb076431cb7e184c699d7adc5"
+  "source_hash": "a0e6bc78b0b5e767add8856cd00bcb8c445d13469975e916903fca7edde6fc39"
 }
