@@ -38,4 +38,4 @@ Ethics approvals recorded in `dataset_description.json` are Air University Ethic
 - Montage derivative: `derivatives/fnirs-montage/`, with `README.md`, `dataset_description.json`, montage tables, one montage channel/optode pair, and one fsaverage optode/coordsystem pair per subject.
 - NeuralReport derivative: `derivatives/neuralreport/`, containing `README.md`, `dataset_description.json`, `summary.json`, and `report.html`.
 
-No `sourcedata/` directory is present in this repository; upstream source archives and auxiliary files remain available from the cited Figshare release.
+No `sourcedata/` directory is present in this repository; upstream source archives and auxiliary files remain available from the cited Figshare release. The 13 source ZIP archives removed from the current tree in version 1.0.17 (retained only in prior git history) also contained 13 `.roh` hardware auxiliary files and 11 `.acc` accelerometer time-series files (semicolon-delimited numeric NIRx recordings without person names or machine paths; unscreened by automated readers).
