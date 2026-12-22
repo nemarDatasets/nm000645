@@ -1,3 +1,6 @@
+1.0.28	2026-12-22
+	- Clarified in README that *_events.tsv is present for sub-p001 through sub-p011 only (absent for sub-p012 and sub-p013, whose SNIRFs contain zero stimulus groups), documented unmapped numeric trial_type codes 0 and 1 in task-motorimagery_events.json and README, updated derivative SourceDatasets versions to 1.0.28, and regenerated derivatives/neuralreport/.
+
 1.0.27	2026-12-22
 	- Documented the 13 historical .roh and 11 historical .acc NIRx auxiliary files from the removed source archives in README; synchronized derivative SourceDatasets versions to 1.0.27 and regenerated derivatives/neuralreport/.
 

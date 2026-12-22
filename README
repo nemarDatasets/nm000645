@@ -33,7 +33,7 @@ Ethics approvals recorded in `dataset_description.json` are Air University Ethic
 ## Directory layout
 
 - Root: `dataset_description.json`, `participants.tsv`, `participants.json`, `task-motorimagery_events.json`, `README`, `CHANGES`, `LICENSE`.
-- Raw recordings: `sub-p001/nirs/` through `sub-p013/nirs/`; each contains one `.snirf`, its `_nirs.json`, `_channels.tsv`, `_events.tsv`, `_optodes.tsv`, and `_coordsystem.json`.
+- Raw recordings: `sub-p001/nirs/` through `sub-p013/nirs/`; each contains one `.snirf`, its `_nirs.json`, `_channels.tsv`, `_optodes.tsv`, and `_coordsystem.json`. Event sidecars (`*_events.tsv`, 15 events each) are present for `sub-p001` through `sub-p011` only (11 of 13 subjects) and absent for `sub-p012` and `sub-p013` because those two source SNIRF recordings contain zero stimulus groups. `trial_type` retains upstream numeric stim codes `0` and `1` verbatim (explicit code labels are unstated in the source files; the associated publication, `doi:10.3389/frobt.2025.1695169`, describes a 45 s initial rest, three cycles alternating 5 s plantarflexion MI + 10 s rest and 5 s dorsiflexion MI + 10 s rest, and a 45 s final rest).
 - Conversion and QC code: `code/README`, `code/conversion/`, `code/processing/`, and `code/qc/`.
 - Montage derivative: `derivatives/fnirs-montage/`, with `README.md`, `dataset_description.json`, montage tables, one montage channel/optode pair, and one fsaverage optode/coordsystem pair per subject.
 - NeuralReport derivative: `derivatives/neuralreport/`, containing `README.md`, `dataset_description.json`, `summary.json`, and `report.html`.
