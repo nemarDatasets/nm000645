@@ -1,3 +1,7 @@
+1.0.29	2026-12-25
+	- Added the 9 raw recordings missing from earlier versions (sub-p014 to sub-p022), so all 22 participants of the source release are present. Same-named upstream files had been reduced to one per name. Existing recordings are unchanged.
+	- Extended participants.tsv and derivatives/fnirs-montage/ to 22 subjects, regenerated derivatives/neuralreport/, and rewrote README with source, participant, event and ethics details.
+
 1.0.28	2026-12-22
 	- Clarified in README that *_events.tsv is present for sub-p001 through sub-p011 only (absent for sub-p012 and sub-p013, whose SNIRFs contain zero stimulus groups), documented unmapped numeric trial_type codes 0 and 1 in task-motorimagery_events.json and README, updated derivative SourceDatasets versions to 1.0.28, and regenerated derivatives/neuralreport/.
 
