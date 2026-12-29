@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Both Ankle fNIRS MI dataset",
-  "description": "Continuous-wave fNIRS recordings from 22 participants performing motor imagery of both ankles (plantarflexion and dorsiflexion imagery), converted to BIDS-NIRS from a public Figshare release. Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 source-detector pairs, 760 and 850 nm) at about 10.17 Hz. The dataset supports research on lower-limb motor imagery and fNIRS-based brain-computer interfaces.",
-  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave system with 8 sources and 8 detectors (20 source-detector pairs, 40 channels) at 10.1725 Hz, using wavelengths of 760 and 850 nm. The paradigm consisted of a 45 s initial rest, three cycles of 5 s plantarflexion imagery, 10 s rest, 5 s dorsiflexion imagery and 10 s rest, and a 45 s final rest.",
+  "description": "This dataset contains continuous-wave fNIRS recordings from 22 participants performing motor imagery of both ankles (plantarflexion and dorsiflexion imagery). Data were acquired with a NIRx NIRSport2 system (8 sources, 8 detectors, 20 source-detector pairs, 760 and 850 nm) and converted to BIDS-NIRS from the public Figshare release. It supports research on lower-limb motor imagery and fNIRS-based brain-computer interfaces and rehabilitation.",
+  "methods_description": "Recordings were acquired with a NIRx NIRSport2 continuous-wave system at about 10.17 Hz with 40 raw-intensity channels. The paradigm comprised a 45 s initial rest, three cycles of 5 s plantarflexion imagery, 10 s rest, 5 s dorsiflexion imagery and 10 s rest, and a 45 s final rest. Participants gave written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,7 +34,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -65,7 +67,7 @@
     "nirs"
   ],
   "sizes": [
-    "74.53 MB (45 files)"
+    "49.87 MB (23 files)"
   ],
   "formats": [
     ".html",
@@ -78,5 +80,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f3d2a154a59fc17297e048c59d72144f37ed67d25e40c56c8c0738af9b7fe607"
+  "source_hash": "ff45954c4eb3870f93aca40e3ec0fe3597671046a158ea906f87bb6648550f76"
 }
